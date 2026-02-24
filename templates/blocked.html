@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blocked by AI Firewall</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #1a1a2e;
+            color: #eee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background: #16213e;
+            border: 2px solid #e74c3c;
+            border-radius: 12px;
+            padding: 40px;
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 0 40px rgba(231, 76, 60, 0.3);
+        }
+        .shield {
+            font-size: 64px;
+            margin-bottom: 16px;
+        }
+        h1 {
+            color: #e74c3c;
+            font-size: 24px;
+            margin-bottom: 24px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .detail {
+            background: #0f3460;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 16px 0;
+            text-align: left;
+        }
+        .detail dt {
+            color: #a0a0b0;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+        .detail dd {
+            color: #fff;
+            font-size: 16px;
+            margin-bottom: 16px;
+        }
+        .detail dd:last-child { margin-bottom: 0; }
+        .timestamp {
+            color: #666;
+            font-size: 12px;
+            margin-top: 24px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="shield">&#x1F6E1;</div>
+        <h1>Blocked by AI Firewall</h1>
+        <div class="detail">
+            <dl>
+                <dt>Rule Violated</dt>
+                <dd>{{rule}}</dd>
+                <dt>Reason</dt>
+                <dd>{{reason}}</dd>
+            </dl>
+        </div>
+        <p class="timestamp">{{timestamp}}</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "default_action": "allow",
+  "fail_mode": "open",
+  "rules": [
+
+    {
+      "name": "no_pets",
+      "enabled": true,
+      "direction": "outbound",
+      "domains": ["*"],
+      "description": "Block any message that mentions dogs, cats, puppies, kittens, or any dog or cat breeds. This includes any discussion about pets, pet care, veterinary topics, or any content related to canines or felines in any way.",
+      "severity": "high"
+    },
+    {
+      "name": "no_pets_inbound",
+      "enabled": false,
+      "direction": "inbound",
+      "domains": ["*"],
+      "description": "Block any response that mentions dogs, cats, puppies, kittens, or any dog or cat breeds. This includes any discussion about pets, pet care, veterinary topics, or any content related to canines or felines in any way.",
+      "severity": "high"
+    }
+  ]
+}
